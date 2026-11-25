@@ -150,11 +150,6 @@ public class PassengerTrip extends AppCompatActivity {
                 }
             });
         }
-
-        if (btnNeedHelp != null) {
-            btnNeedHelp.setOnClickListener(v ->
-                    Toast.makeText(this, "Alert sent to emergency contact and security dispatch!", Toast.LENGTH_LONG).show()
-            );
-        }
+        
     }
 }
